@@ -91,7 +91,7 @@ We recommend that you also furnish a synchronous version if possible by overridi
 
 ## Use
 
-When you are using a class that implements asynchornous disposal, call the static `UsingAsync` method.
+When you are using a class that implements asynchronous disposal, call the static `UsingAsync` method.
 
 ```C#
 await Gear.Components.Disposable.UsingAsync(disposableObject, () =>
@@ -178,6 +178,6 @@ If you want to ensure that certain operations cannot occur after the class has b
 `Gear.Components.Disposable` has the following functionality implemented for you already:
 
 * garbage collector invocation of the finalizer will be suppressed once disposal has succeeded
-* when the finalizer is called by the garbage collector because your class was not explicitly disposed, synchronous disposal will be used first if available according to `IsDisposable`, and if not, the finalizer will wait block while calling `DisposeAsync`
+* when the finalizer is called by the garbage collector because your class was not explicitly disposed, synchronous disposal will be used first if available according to `IsDisposable`, and if not, the finalizer will block while calling `DisposeAsync`
 * whether disposal has occurred successfully is tracked internally and subsequent attempts to dispose of your class will be ignored
 * disposal methods (`void Dispose()` and `Task DisposeAsync(CancellationToken cancellationToken)`) employ locking to ensure that one and only one thread (or async execution context) can be attempting to dispose of your class at a time
