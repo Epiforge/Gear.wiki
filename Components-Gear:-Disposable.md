@@ -85,7 +85,7 @@ class MyClass : Gear.Components.Disposable
 }
 ```
 
-We recommend that you also furnish a synchronous version if possible by overriding the `Dispose` method and omit the above override of `IsDisposable`, when possible. Blocking the finalizer while explicitly waiting for the `DisposeAsync` method to execute is undesirable.
+We recommend that you also furnish a synchronous version if possible by overriding the `Dispose` method and omit the above override of `IsDisposable`, when possible. If you do not, the base class will be forced to block the thread executing the finalizer while explicitly waiting for the `DisposeAsync` method to execute, which is undesirable.
 
 *Note: If the `DisposeAsync` method throws an exception, the object will not be considered disposed.*
 
