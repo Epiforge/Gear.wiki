@@ -150,7 +150,7 @@ When provided a cancellation token, `UsingAsync` will only throw an `OperationCa
 # Disposal Status
 
 To determine whether the class has been disposed, get the value of the `IsDisposed` property.
-This property is not available to callers, but you can hide the property with your own if you want to expose it.
+This property is not available to outside callers, but you can hide the property with your own if you want to expose it.
 
 ```C#
 class MyClass : Gear.Components.Disposable
