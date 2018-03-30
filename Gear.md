@@ -1,1 +1,1 @@
-* [Components](Components-Gear)
+* [Components](Components)
