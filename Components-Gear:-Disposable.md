@@ -1,4 +1,4 @@
-This class requires the `Gear.Components` NuGet package.
+This class requires the [Gear.Components](https://www.nuget.org/packages/Gear.Components/) NuGet package.
 
 - [Virtual Members of Disposable](#virtual-members-of-disposable)
 - [Synchronous Disposal](#synchronous-disposal)
