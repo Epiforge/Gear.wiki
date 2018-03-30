@@ -1,3 +1,3 @@
 Classes
 
-* [Disposable](Components Gear: Disposable)
+* [Disposable](Components-Gear%3A-Disposable)
