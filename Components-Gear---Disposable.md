@@ -36,7 +36,7 @@ class MyClass : Gear.Components.Disposable
         // TODO: release unmanaged resources
         if (disposing)
         {
-            // TODO: perform any additional disposal logic that should only be executed when NOT being finalized by the garbage collector
+            // TODO: additional logic only executed when NOT being finalized
         }
     }
 }
@@ -72,7 +72,7 @@ class MyClass : Gear.Components.Disposable
         // TODO: release unmanaged resources
         if (disposing)
         {
-            // TODO: perform any additional disposal logic that should only be executed when NOT being finalized by the garbage collector
+            // TODO: additional logic only executed when NOT being finalized
         }
     }
 
