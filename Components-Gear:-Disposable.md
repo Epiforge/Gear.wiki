@@ -68,6 +68,7 @@ class MyClass : Gear.Components.Disposable
 {
     protected override async Task DisposeAsync(bool disposing, CancellationToken cancellationToken)
     {
+        cancellationToken.ThrowIfCancellationRequested();
         await base.DisposeAsync(disposing, cancellationToken);
         // TODO: release unmanaged resources
         if (disposing)
@@ -127,6 +128,7 @@ You can also provide `UsingAsync` with methods that accept the cancellation toke
 using (var cancellationTokenSource = new CancellationTokenSource(500))
     await Gear.Components.Disposable.UsingAsync(disposableObject, ct =>
     {
+        ct.ThrowIfCancellationRequested();
         // disposableObject will be disposed once execution exits this anonymous method
     }, cancellationToken: cancellationTokenSource.Token);
 ```
