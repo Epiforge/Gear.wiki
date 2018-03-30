@@ -1,3 +1,1 @@
-Gear
-
 * [Components](Components-Gear)
