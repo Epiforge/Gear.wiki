@@ -1,3 +1,3 @@
-Components Gear
+Gear
 
-* Disposable
+* [Components](Components-Gear)
