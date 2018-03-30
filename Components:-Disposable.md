@@ -9,6 +9,7 @@ It supports the `IDisposable` paradigm already present in the .NET BCL, but also
 - [Asynchronous Disposal](#asynchronous-disposal)
     - [Implementation](#implementation)
     - [Use](#use)
+        - [Extensions](#extensions)
         - [Cancellation Tokens](#cancellation-tokens)
 - [Disposal Status](#disposal-status)
 - [Added Benefits](#added-benefits)
@@ -112,6 +113,8 @@ await Gear.Components.Disposable.UsingAsync(disposableObject, async () =>
 ```
 
 *Warning: If the class does not implement asynchronous disposal according to the `IsAsyncDisposable` property, an `InvalidOperationException` will be thrown by `DisposeAsync` when `UsingAsync` invokes it.*
+
+### Extensions
 
 There are extensions available to make this syntax a little easier to deal with.
 
