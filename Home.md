@@ -1,3 +1,3 @@
-Gear Libraries
+Libraries
 
 * [Components](Components)
