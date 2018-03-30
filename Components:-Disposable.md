@@ -131,7 +131,7 @@ await disposableObject.UsingAsync(() =>
 
 ### Cancellation Tokens
 
-All overloads of `UsingAsync` will accept a cancellation token as an optional argument.
+All overloads of `UsingAsync` (including the extension methods) will accept a cancellation token as an optional argument.
 
 ```C#
 using (var cancellationTokenSource = new CancellationTokenSource(500))
