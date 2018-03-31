@@ -1,3 +1,5 @@
-Classes
+This library is publicly available via the [Gear.Components](https://www.nuget.org/packages/Gear.Components/) NuGet package.
 
-* [Disposable](Disposable)
+# Classes
+
+* [Disposable](Disposable) - Base class to inherit from to easily implement disposal logic
