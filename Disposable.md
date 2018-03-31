@@ -82,7 +82,7 @@ class MyClass : Gear.Components.Disposable
         }
     }
 
-    protected override bool IsAsyncDisposable => true
+    protected override bool IsAsyncDisposable => true;
 }
 ```
 
