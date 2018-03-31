@@ -1,4 +1,4 @@
-This class requires the [Gear.Components](https://www.nuget.org/packages/Gear.Components/) NuGet package.
+This class is a part of the [Components](Components) library.
 It is an abstract base class that you may inherit from in your own classes to easily implement disposal logic.
 It supports the `IDisposable` paradigm already present in the .NET BCL, but also provides for asynchronous disposal.
 
