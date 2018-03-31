@@ -69,8 +69,7 @@ To implement asynchronous disposal, make sure your class inherits (ultimately) f
 ```C#
 class MyClass : Gear.Components.Disposable
 {
-    protected override async Task DisposeAsync(bool disposing,
-                                               CancellationToken cancellationToken)
+    protected override async Task DisposeAsync(bool disposing, CancellationToken cancellationToken)
     {
         cancellationToken.ThrowIfCancellationRequested();
         // TODO: release unmanaged resources
