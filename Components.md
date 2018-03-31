@@ -1,3 +1,3 @@
 Classes
 
-* [Disposable](Components%3A-Disposable)
+* [Disposable](Disposable)
