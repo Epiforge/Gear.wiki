@@ -27,7 +27,7 @@ It supports the `IDisposable` paradigm already present in the .NET BCL, but also
 
 ## Implementation
 
-To implement synchronous disposal, make sure your class inherits (ultimately) from `Gear.Components.Disposable`, and then override the `Dispose` method.
+To implement synchronous disposal, make sure your class inherits (ultimately) from `Gear.Components.Disposable`, and then override the `Dispose` method and the `IsDisposable` property.
 
 ```C#
 class MyClass : Gear.Components.Disposable
@@ -41,6 +41,8 @@ class MyClass : Gear.Components.Disposable
             // TODO: additional logic only executed when NOT being finalized
         }
     }
+
+    protected override bool IsDisposable => true;
 }
 ```
 
@@ -63,7 +65,7 @@ using (disposableObject)
 
 ## Implementation
 
-To implement asynchronous disposal, make sure your class inherits (ultimately) from `Gear.Components.Disposable`, and then override the `DisposeAsync` method and the `IsAsyncDisposable` property (and potentially the `IsDisposable` property).
+To implement asynchronous disposal, make sure your class inherits (ultimately) from `Gear.Components.Disposable`, and then override the `DisposeAsync` method and the `IsAsyncDisposable` property.
 
 ```C#
 class MyClass : Gear.Components.Disposable
@@ -81,13 +83,10 @@ class MyClass : Gear.Components.Disposable
     }
 
     protected override bool IsAsyncDisposable => true
-
-    // This is necessary to ensure that instances being finalized do not invoke Dispose
-    protected override bool IsDisposable => false;
 }
 ```
 
-We recommend that you also furnish a synchronous version if possible by overriding the `Dispose` method and omit the above override of `IsDisposable`, when possible.
+We recommend that you also furnish a synchronous version when possible.
 If you do not, the base class will be forced to block the thread executing the finalizer while explicitly waiting for the `DisposeAsync` method to execute (which is generally considered undesirable) to ensure disposal still occurs even in the absence of a synchronous implementation.
 
 *Note: If the `DisposeAsync` method throws an exception, the object will not be considered disposed.*
