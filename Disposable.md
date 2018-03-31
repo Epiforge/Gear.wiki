@@ -34,7 +34,6 @@ class MyClass : Gear.Components.Disposable
 {
     protected override void Dispose(bool disposing)
     {
-        base.Dispose(disposing);
         // TODO: release unmanaged resources
         if (disposing)
         {
@@ -74,7 +73,6 @@ class MyClass : Gear.Components.Disposable
                                                CancellationToken cancellationToken)
     {
         cancellationToken.ThrowIfCancellationRequested();
-        await base.DisposeAsync(disposing, cancellationToken);
         // TODO: release unmanaged resources
         if (disposing)
         {
