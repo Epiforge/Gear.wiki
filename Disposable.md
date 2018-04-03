@@ -58,7 +58,7 @@ using (disposableObject)
 }
 ```
 
-*Warning: If the class does not implement synchronous disposal according to the `IsDisposable` property, an `InvalidOperationException` will be thrown by `Dispose` when the CLR invokes it.*
+*Warning: If the class does not implement synchronous disposal, an `InvalidOperationException` will be thrown by `Dispose` when the CLR invokes it.*
 
 # Asynchronous Disposal
 
