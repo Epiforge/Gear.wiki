@@ -20,7 +20,7 @@ It supports the `IDisposable` paradigm already present in the .NET BCL, but also
 
 * `void Dispose(bool disposing)` - the logic to execute when disposing of your class synchronously
 * `Task DisposeAsync(bool disposing, CancellationToken canecallationToken)` - the the logic to execute when disposing of your class asynchronously
-* `bool IsDisposable { get }` - lets the base class know that your class is designed to be disposed of synchronously (the default implementation returns `true`)
+* `bool IsDisposable { get }` - lets the base class know that your class is designed to be disposed of synchronously (the default implementation returns `false`)
 * `bool IsAsyncDisposable { get }` - lets the base class know that your class is designed to be disposed of asynchronously (the default implementation returns `false`) 
 
 # Synchronous Disposal
