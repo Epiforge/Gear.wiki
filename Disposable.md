@@ -108,7 +108,7 @@ await Gear.Components.Disposable.UsingAsync(disposableObject, async () =>
 });
 ```
 
-*Warning: If the class does not implement asynchronous disposal according to the `IsAsyncDisposable` property, an `InvalidOperationException` will be thrown by `DisposeAsync` when `UsingAsync` invokes it.*
+*Warning: If the class does not implement asynchronous disposal, an `InvalidOperationException` will be thrown by `DisposeAsync` when `UsingAsync` invokes it.*
 
 ### Extensions
 
